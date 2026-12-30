@@ -12,4 +12,4 @@ Prayer times: [adhan](https://github.com/batoulapps/adhan-js) (MIT). Fonts: Mont
 A whole plan (up to 400 days) can be imported once with `whole_plan: true`; a later week replaces only its own days and keeps their missions.
 Personal targets (gates, peaks, missions, kit) come only from the imported file, never from this code.
 
-Tests: `node --test tests/core.test.js`, `node tests/e2e.cjs`, `node tests/features.cjs`, `node tests/film.cjs`, `node tests/layout.cjs`.
+Tests: `node --test tests/core.test.js`, `node tests/e2e.cjs`, `node tests/features.cjs`, `node tests/film.cjs`, `node tests/layout.cjs`, `node tests/year.cjs`.
